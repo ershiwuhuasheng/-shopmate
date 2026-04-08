@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3WIN.ai - Proactive AI Sales Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner wrap">
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-link is-active" data-page="home" data-i18n="nav.home">Home</button>
+        <button class="nav-link" data-page="product" data-i18n="nav.product">Product</button>
+        <button class="nav-link" data-page="solution" data-i18n="nav.solution">Solution</button>
+        <button class="nav-link" data-page="about" data-i18n="nav.about">About us</button>
+        <button class="nav-link" data-page="resource" data-i18n="nav.resource">Resource</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="nav-cta pressable" data-jump-page="solution" data-i18n="nav.cta">Start for free</button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn is-active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div id="page-home" class="page is-active">
+      <section class="hero reveal">
+        <div class="wrap hero-shell">
+          <div class="hero-copy">
+            <h1 data-i18n-html="hero.title">Proactive AI Sales <span>Agent</span></h1>
+            <p class="hero-desc" data-i18n-html="hero.desc">Proactively acting before visitors leave, sparking conversations,<br />and turning chats into sales for maximum conversions</p>
+
+            <div class="hero-actions">
+              <button class="btn btn-light pressable" data-jump-page="product">
+                <img class="btn-shopify" src="assets/image 32.png" alt="" aria-hidden="true" />
+                <span data-i18n="hero.install">Install on Shopify</span>
+              </button>
+              <button class="btn btn-dark pressable" data-jump-page="solution" data-i18n="hero.signup">Sign up free</button>
+            </div>
+
+            <div class="hero-meta">
+              <span data-i18n="hero.trial">Free 14-day trial</span>
+              <span data-i18n="hero.card">No credit card required</span>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <img class="hero-stage-image" src="assets/hero-main.jpg" alt="ShopMate proactive sales visual" />
+            <div class="hero-bubble hero-bubble-left" data-i18n-html="hero.bubbleLeft">Hi! I noticed you're viewing our<br />fitness trackers. Can I help you<br />find the best one?</div>
+            <div class="hero-bubble hero-bubble-right" data-i18n="hero.bubbleRight">Sure! What features are most popular?</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark feature reveal">
+        <div class="wrap section-head">
+          <h2 data-i18n-html="feature.heading">What we can <span>do</span></h2>
+          <p class="section-sub" data-i18n="feature.sub">Faster, sharper, and more engaging than any sales</p>
+        </div>
+
+        <div class="wrap">
+          <article class="feature-spotlight">
+            <div class="feature-scene">
+              <span class="feature-chip feature-chip-1" data-i18n="feature.tag1">Engage before visitors leave</span>
+              <span class="feature-chip feature-chip-2" data-i18n="feature.tag2">Guided Selling</span>
+              <span class="feature-chip feature-chip-3" data-i18n="feature.tag3">Turns Chats into Checkouts</span>
+
+              <div class="feature-photo-frame">
+                <img
+                  src="https://images.pexels.com/photos/16527213/pexels-photo-16527213.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="ShopMate pop-up demo"
+                  onerror="this.onerror=null;this.src='assets/hero-main.jpg';"
+                />
+              </div>
+
+              <img class="feature-sparkles" src="assets/sparkles.svg" alt="" aria-hidden="true" />
+
+              <div class="feature-chat feature-chat-top" data-i18n="feature.chat1">Hi there! 👋</div>
+              <div class="feature-chat feature-chat-middle" data-i18n="feature.chat2">Looking for breathable summer jeans?</div>
+              <div class="feature-chat feature-chat-bottom" data-i18n="feature.chat3">Not sure about your size?</div>
+
+              <div class="feature-bot" aria-hidden="true">
+                <img src="assets/Vector.svg" alt="" />
+              </div>
+            </div>
+
+            <div class="feature-copy">
+              <h3 data-i18n-html="feature.title">Proactive AI-Powered Pop-up <span>Generator</span></h3>
+              <ul class="feature-list">
+                <li data-i18n="feature.li1">Trigger just before exit to intercept drop-off</li>
+                <li data-i18n="feature.li2">Spark conversations and keep visitors engaged</li>
+                <li data-i18n="feature.li3">Turn passersby into qualified chats and leads</li>
+              </ul>
+
+              <button class="btn btn-blue pressable feature-button" data-jump-page="solution">
+                <span data-i18n="feature.btn">Try to start</span>
+                <span class="btn-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section pain reveal">
+        <div class="wrap">
+          <div class="section-head section-head-light">
+            <h2 data-i18n="pain.title">We Know Where It Hurts-And We Go Further.</h2>
+            <p class="section-sub" data-i18n="pain.sub">From first-touch friction to checkout hesitation, ShopMate closes the revenue gaps that generic AI leaves behind.</p>
+          </div>
+
+          <div class="pain-grid">
+            <article class="pain-card">
+              <span class="pain-card-index">01</span>
+              <h3 data-i18n="pain.c1t">Traffic to Inquiry, Not Just Landing</h3>
+              <p data-i18n="pain.c1d">AI starts conversations the moment intent appears and guides visitors into product discovery with context-aware prompts.</p>
+            </article>
+            <article class="pain-card">
+              <span class="pain-card-index">02</span>
+              <h3 data-i18n="pain.c2t">Instant Attention, Closer-to-Sale</h3>
+              <p data-i18n="pain.c2d">Capture hesitation in real time, inject the right message, and reduce bounce before it becomes lost demand.</p>
+            </article>
+            <article class="pain-card">
+              <span class="pain-card-index">03</span>
+              <h3 data-i18n="pain.c3t">Recommend and Upsell in Real Time</h3>
+              <p data-i18n="pain.c3d">Personalized product guidance, objection handling, and bundle nudges all happen inside the same conversation.</p>
+            </article>
+            <article class="pain-card">
+              <span class="pain-card-index">04</span>
+              <h3 data-i18n="pain.c4t">Answer Every Touch Equally Instantly</h3>
+              <p data-i18n="pain.c4d">Always-on AI support handles repetitive questions with consistent quality, freeing humans for higher-value work.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark steps reveal">
+        <div class="wrap section-head">
+          <h2 data-i18n="steps.title">Set Up in 5 Minutes - 4 Steps, No Code</h2>
+          <p class="section-sub" data-i18n="steps.sub">Multimodal Knowledge Ingestion, Auto-Trained Sale Agent.</p>
+        </div>
+
+        <div class="wrap">
+          <div class="steps-layout">
+            <div class="steps-ring" aria-hidden="true"></div>
+
+            <article class="step-card step-card-1">
+              <div class="step-number step-number-1">01</div>
+              <div class="step-copy">
+                <h3 data-i18n="steps.s1t">Register an Account</h3>
+                <p data-i18n="steps.s1d">just 3 seconds to sign up.</p>
+              </div>
+            </article>
+
+            <article class="step-card step-card-2">
+              <div class="step-number step-number-2">02</div>
+              <div class="step-copy">
+                <h3 data-i18n="steps.s2t">Connect to Shopify</h3>
+                <p data-i18n="steps.s2d">authorize access and automatically sync your products and store info.</p>
+              </div>
+            </article>
+
+            <article class="step-card step-card-3">
+              <div class="step-number step-number-3">03</div>
+              <div class="step-copy">
+                <h3 data-i18n="steps.s3t">Test Your Bot</h3>
+                <p data-i18n="steps.s3d">run a quick conversation test to make sure everything works.</p>
+              </div>
+            </article>
+
+            <article class="step-card step-card-4">
+              <div class="step-number step-number-4">04</div>
+              <div class="step-copy">
+                <h3 data-i18n="steps.s4t">Enable in Shopify Theme Editor</h3>
+                <p data-i18n="steps.s4d">switch it on in your theme settings and go live.</p>
+              </div>
+            </article>
+
+            <div class="steps-phone-shell">
+              <div class="phone-device">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <div class="phone-topbar">
+                    <img src="assets/Vector.svg" alt="" aria-hidden="true" />
+                    <strong data-i18n="steps.phoneTitle">Live Chat</strong>
+                  </div>
+
+                  <div class="phone-message phone-message-primary" data-i18n="steps.phoneIntro">Hi there! 👋 I'm ShopMate, your friendly AI salesperson.</div>
+                  <div class="phone-message phone-message-secondary" data-i18n="steps.phonePrompt">How can I help you today?</div>
+
+                  <div class="phone-product-card">
+                    <div class="phone-product-visual">
+                      <img src="assets/1007119_CANNES_MIDI_DRESS_STRIPE_1.webp" alt="Blue dress product preview" />
+                    </div>
+
+                    <div class="phone-product-meta">
+                      <span class="phone-product-name" data-i18n="steps.phoneProduct">Blue Dress</span>
+                      <strong data-i18n="steps.phonePrice">$149.99</strong>
+                    </div>
+
+                    <div class="phone-action-grid">
+                      <span data-i18n="steps.phoneAction1">Ask About</span>
+                      <span data-i18n="steps.phoneAction2">Compare</span>
+                      <span data-i18n="steps.phoneAction3">Add to Cart</span>
+                      <span data-i18n="steps.phoneAction4">Find Similar</span>
+                    </div>
+                  </div>
+
+                  <div class="phone-footer">
+                    <span data-i18n="steps.phoneFoot1">Attachment</span>
+                    <span data-i18n="steps.phoneFoot2">Emoji</span>
+                    <span data-i18n="steps.phoneFoot3">Clear</span>
+                    <span data-i18n="steps.phoneFoot4">Shortcuts</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials reveal">
+        <div class="wrap">
+          <div class="section-head section-head-light">
+            <h2 data-i18n="testimonials.title">Customer on 3WiN.ai</h2>
+            <p class="section-sub" data-i18n-html="testimonials.sub">How 3WiN.ai is helping Shopify stores convert more visitors and<br />serve them better.</p>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <span class="testimonial-quote">"</span>
+              <p data-i18n="testimonials.q1">3WiN AI feels like having a top sales associate online 24/7. It suggests the perfect outfits, answers size questions instantly, and our return rate dropped by 15%.</p>
+              <div class="testimonial-person">
+                <img src="https://www.figma.com/api/mcp/asset/482e19c6-9142-4a4f-b5a6-b7429307bc9e" alt="Olivia Parker" onerror="this.onerror=null;this.src='assets/avatar.svg';" />
+                <div>
+                  <strong data-i18n="testimonials.c1n">Olivia Parker</strong>
+                  <span data-i18n="testimonials.c1r">Owner, Livia Wear</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-quote">"</span>
+              <p data-i18n="testimonials.q2">Customers often have skincare questions before buying. With 3WiN AI, they get instant, personalized recommendations and our conversion rate for new visitors jumped by 22%.</p>
+              <div class="testimonial-person">
+                <img src="https://www.figma.com/api/mcp/asset/c82bc5e6-c8c9-4746-a902-a0617650a0b4" alt="Sophie Martinez" onerror="this.onerror=null;this.src='assets/avatar.svg';" />
+                <div>
+                  <strong data-i18n="testimonials.c2n">Sophie Martinez</strong>
+                  <span data-i18n="testimonials.c2r">Founder, GlowLab Beauty</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-quote">"</span>
+              <p data-i18n="testimonials.q3">We get lots of questions about ingredients and dosage. The AI answers them accurately every time, builds trust, and our repeat purchase rate is noticeably higher.</p>
+              <div class="testimonial-person">
+                <img src="https://www.figma.com/api/mcp/asset/e0b4ec49-733d-4de9-9dcf-d2d1c0c9199b" alt="Michael Thompson" onerror="this.onerror=null;this.src='assets/avatar.svg';" />
+                <div>
+                  <strong data-i18n="testimonials.c3n">Michael Thompson</strong>
+                  <span data-i18n="testimonials.c3r">Owner, VitaPlus Health</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark compare reveal">
+        <div class="wrap section-head">
+          <h2 data-i18n="compare.title">What Makes Us Different?</h2>
+          <p class="section-sub" data-i18n-html="compare.sub">See how Shopmate AI Sales Robot outperforms basic AI assistants in driving sales<br />and customer engagement.</p>
+        </div>
+
+        <div class="wrap compare-grid">
+          <article class="compare-panel compare-panel-basic">
+            <div class="compare-icon-shell">
+              <img src="assets/Vector.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3 data-i18n="compare.basic">Basic AI Assistant</h3>
+            <ul class="compare-list">
+              <li><span class="compare-mark compare-mark-basic" aria-hidden="true"></span><div><strong data-i18n="compare.k1">Customer Outreach</strong><span data-i18n="compare.b1">Reactive: Waits for Inquiries</span></div></li>
+              <li><span class="compare-mark compare-mark-muted" aria-hidden="true"></span><div><strong data-i18n="compare.k2">Purchase Guidance</strong><span data-i18n="compare.b2">Provides Instructions</span></div></li>
+              <li><span class="compare-mark compare-mark-muted" aria-hidden="true"></span><div><strong data-i18n="compare.k3">Objection Handling</strong><span data-i18n="compare.b3">Just the Facts</span></div></li>
+              <li><span class="compare-mark compare-mark-muted" aria-hidden="true"></span><div><strong data-i18n="compare.k4">Sales Follow-Up</strong><span data-i18n="compare.b4">One-Time Interaction</span></div></li>
+              <li><span class="compare-mark compare-mark-muted" aria-hidden="true"></span><div><strong data-i18n="compare.k5">Information Focus</strong><span data-i18n="compare.b5">Overloads with Details</span></div></li>
+              <li><span class="compare-mark compare-mark-muted" aria-hidden="true"></span><div><strong data-i18n="compare.k6">Recommendations</strong><span data-i18n="compare.b6">Matches Requests</span></div></li>
+            </ul>
+          </article>
+
+          <article class="compare-panel compare-panel-pro">
+            <div class="compare-panel-inner">
+              <div class="compare-icon-shell compare-icon-shell-light">
+                <img src="assets/Vector.svg" alt="" aria-hidden="true" />
+              </div>
+              <h3 data-i18n="compare.pro">Shopmate: The AI Sales Robot</h3>
+              <ul class="compare-list compare-list-light">
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k1">Customer Outreach</strong><span data-i18n="compare.p1">Proactive: Starts the Conversation</span></div></li>
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k2">Purchase Guidance</strong><span data-i18n="compare.p2">Guides Customers to Purchase</span></div></li>
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k3">Objection Handling</strong><span data-i18n="compare.p3">Persuades with Benefits & Offers</span></div></li>
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k4">Sales Follow-Up</strong><span data-i18n="compare.p4">Builds Lasting Relationships</span></div></li>
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k5">Information Focus</strong><span data-i18n="compare.p5">Delivers Key Selling Points</span></div></li>
+                <li><span class="compare-mark compare-mark-pro" aria-hidden="true"></span><div><strong data-i18n="compare.k6">Recommendations</strong><span data-i18n="compare.p6">Anticipates Customer Needs</span></div></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta reveal">
+        <div class="cta-loop cta-loop-left" aria-hidden="true"></div>
+        <div class="cta-loop cta-loop-right" aria-hidden="true"></div>
+        <div class="wrap cta-inner">
+          <h2 data-i18n-html="cta.title">Ready to turn your traffic into<br />sales - automatically?</h2>
+          <button class="btn btn-dark pressable" data-jump-page="solution" data-i18n="cta.btn">Start for free</button>
+          <p data-i18n="cta.sub">Try ShopMate free. No credit card. Just results.</p>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-product" class="page sub-page">
+      <section class="wrap sub-page-head reveal">
+        <h2 data-i18n="product.title">Product</h2>
+        <p data-i18n="product.sub">The full stack behind proactive AI selling, from on-site engagement to revenue guidance.</p>
+      </section>
+      <section class="wrap sub-grid reveal">
+        <article class="sub-card">
+          <h3 data-i18n="product.c1t">Proactive Pop-up Engine</h3>
+          <p data-i18n="product.c1d">Launch behavior-aware prompts before visitors bounce and convert hesitation into guided conversations.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="product.c2t">Live Product Guidance</h3>
+          <p data-i18n="product.c2d">Recommend the right products, answer objections, and move shoppers toward checkout in-session.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="product.c3t">Revenue Intelligence</h3>
+          <p data-i18n="product.c3d">Surface high-intent moments, conversion blockers, and assisted-sales performance across the funnel.</p>
+        </article>
+      </section>
+    </div>
+
+    <div id="page-solution" class="page sub-page">
+      <section class="wrap sub-page-head reveal">
+        <h2 data-i18n="solution.title">Solution</h2>
+        <p data-i18n="solution.sub">Use ShopMate across acquisition, conversion, retention, and support without adding operational drag.</p>
+      </section>
+      <section class="wrap sub-grid reveal">
+        <article class="sub-card">
+          <h3 data-i18n="solution.c1t">Acquire Better Leads</h3>
+          <p data-i18n="solution.c1d">Engage qualified visitors earlier with messaging tailored to source, session depth, and browsing intent.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="solution.c2t">Lift Conversion Rate</h3>
+          <p data-i18n="solution.c2d">Guide buyers through selection, comparison, and objection handling inside one continuous sales flow.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="solution.c3t">Support at Scale</h3>
+          <p data-i18n="solution.c3d">Resolve repetitive questions instantly while keeping the tone, logic, and offers consistent with your brand.</p>
+        </article>
+      </section>
+    </div>
+
+    <div id="page-about" class="page sub-page">
+      <section class="wrap sub-page-head reveal">
+        <h2 data-i18n="about.title">About us</h2>
+        <p data-i18n="about.sub">We build practical AI sales systems that help e-commerce teams convert more traffic without bloating headcount.</p>
+      </section>
+      <section class="wrap sub-grid reveal">
+        <article class="sub-card">
+          <h3 data-i18n="about.c1t">Mission</h3>
+          <p data-i18n="about.c1d">Turn every storefront visit into a qualified, revenue-minded conversation.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="about.c2t">Approach</h3>
+          <p data-i18n="about.c2d">Mix proactive timing, sales psychology, and real-time store data instead of generic chatbot scripts.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="about.c3t">Promise</h3>
+          <p data-i18n="about.c3d">Fast rollout, measurable lift, and a design language that feels like part of your brand, not a bolt-on widget.</p>
+        </article>
+      </section>
+    </div>
+
+    <div id="page-resource" class="page sub-page">
+      <section class="wrap sub-page-head reveal">
+        <h2 data-i18n="resource.title">Resource</h2>
+        <p data-i18n="resource.sub">Launch packs, implementation notes, and operational templates for teams rolling out ShopMate fast.</p>
+      </section>
+      <section class="wrap sub-grid reveal">
+        <article class="sub-card">
+          <h3 data-i18n="resource.c1t">Implementation Checklist</h3>
+          <p data-i18n="resource.c1d">A no-code rollout sequence covering account setup, catalog sync, theme activation, and live QA.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="resource.c2t">Conversation Playbook</h3>
+          <p data-i18n="resource.c2d">Reference flows for product guidance, exit interception, and objection handling by category.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="resource.c3t">Reporting Template</h3>
+          <p data-i18n="resource.c3d">Track assisted revenue, conversion lift, engagement depth, and deflection savings in one weekly report.</p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

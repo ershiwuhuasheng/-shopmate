@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="150" viewBox="0 0 180 150" fill="none">
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(88 77) rotate(90) scale(54 54)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#F6F6FF"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(45 108) rotate(90) scale(22 22)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.4" stop-color="#E0E7FF"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(35 38) rotate(90) scale(20 20)">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="d" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(135 92) rotate(90) scale(14 14)">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M90 24L98 58L132 66L98 74L90 108L82 74L48 66L82 58L90 24Z" fill="url(#a)"/>
+  <path d="M45 87L49.6 104.4L67 109L49.6 113.6L45 131L40.4 113.6L23 109L40.4 104.4L45 87Z" fill="url(#b)"/>
+  <path d="M35 19L38.5 31.5L51 35L38.5 38.5L35 51L31.5 38.5L19 35L31.5 31.5L35 19Z" fill="url(#c)"/>
+  <path d="M135 81L137.8 90.2L147 93L137.8 95.8L135 105L132.2 95.8L123 93L132.2 90.2L135 81Z" fill="url(#d)"/>
+</svg>
